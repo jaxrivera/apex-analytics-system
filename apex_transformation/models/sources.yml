@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: raw_events
+    database: APEX_PROD
+    schema: RAW
+    tables:
+      - name: s3_event_stream
